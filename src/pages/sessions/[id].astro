@@ -151,7 +151,7 @@ const classifierSet = new Set(data.classifiers ?? []);
 const isSetupathon = classifierSet.has('Setupathons');
 const presentersHeadingTxt = isSetupathon
   ? (presenterDetails.length === 1 ? 'Your setupathon host' : 'Your setupathon hosts')
-  : 'Speed-demo presenters';
+  : (presenterDetails.length === 1 ? 'Guest presenter' : 'Speed-demo presenters');
 const presentersEyebrowTxt = isSetupathon ? 'Hosted by' : 'With';
 const partner = data.partnerMark ?? null;
 const ctaHref = status === 'Recorded' ? data.recordingUrl : data.rsvpUrl;
