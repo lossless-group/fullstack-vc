@@ -34,4 +34,4 @@ Cura keeps one up-to-date record for each portfolio company, built from what fou
 
 ## The Dojo connection
 
-Yohei Nakajima of Untapped Capital advises Cura, and it packages part of his approach and tools. He's our guest on December 3: [Show LPs a Live Dashboard, Not a Deck](/sessions/2026-12-03_agentic-vc-dojo).
+Yohei Nakajima of Untapped Capital advises Cura, and it packages part of his approach and tools. He's our guest on December 3: [Show LPs a Live Dashboard](/sessions/2026-12-03_agentic-vc-dojo).

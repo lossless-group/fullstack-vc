@@ -1,5 +1,5 @@
 ---
-title: "Show LPs a Live Dashboard, Not a Deck"
+title: "Show LPs a Live Dashboard"
 lede: "Guest presenter Yohei Nakajima of Untapped Capital shows the interactive dashboards he built and presents to LPs, in place of the usual deck and data room."
 date_scheduled: 2026-12-03T09:00:00-08:00
 date_posted: 2026-11-19
